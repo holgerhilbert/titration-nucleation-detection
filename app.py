@@ -2506,8 +2506,8 @@ def store(*_):
         else:
             header = delimiter.join(header)
 
-        np.savetxt(outdir / f'{name}-filtered.csv', FILTERED.value,
-                   delimiter=delimiter, header=header, comments='')
+        np.savetxt(outdir / f'{name}-filtered.csv', FILTERED.value.T,
+                   delimiter=delimiter, header=header, comments='', fmt='%.5e')
     log.info(f'saved to {outdir}')
 
 
