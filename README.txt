@@ -36,6 +36,9 @@ NOTE: The following instructions are for windows, UNIX users shall translate the
   A web browser window should open the interface.
   If not, the location can be read from the terminal output.
   Probably 'http://localhost:5060/app'
+  You may be asked if python is allowed to access any public or private networks.
+  This request can be denied ('Cancel') without compromising the functionality
+  of the program, if all file access is local.
 
 ### 3. How to stop
 
